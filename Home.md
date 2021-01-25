@@ -9,8 +9,8 @@ Manufacturing
 Website
 
 # Discuss
-bitbucket Integration with Odoo discuss
-
+Please click on below link to review all the enhancements and customization for Odoo Discuss App. 
+[Discuss Apps](#)
 Project
 
 Helpdesk
